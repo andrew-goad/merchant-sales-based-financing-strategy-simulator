@@ -41,16 +41,10 @@ C146-M00585 · 2026-09-29T22:24:36.285494-04:00 · active path
 **Editorial record note:** Selected excerpt or privacy omission; this is not the complete original message.
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-**Yes—this is a strong cover letter, and I would stop revising it now.** It sounds more like you: clear about the work, attentive to the people relying on it, and specific about your judgment. Wells Fargo establishes consequential delivery; Census and OCC show analytical depth; the portfolio demonstrates what you can build today. The HITL paragraph now earns its place by explaining how you lead and validate that work.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-| Area | Targeted change |
-|---|---|
-| **First-page emphasis** | Bring analytical products, executive decision support, and reporting foundations forward in the profile and capability panel. The current panel still leads heavily with remediation terminology. Preserve the substantive Wells Fargo evidence. |
+[Unrelated job-search details omitted from the public project record.]
 | **MSBF portfolio bullet** | Introduce the financing framework and its purpose before describing the four report pages. Keep the Power Query, semantic-model, DAX, and filtering details—they provide technical evidence beyond the letter. |
 | **CDS portfolio bullet** | Clearly distinguish the strategy-testing campaign—39 runs and 1.95M evaluations—from the Module 1 reconciliation of 50,000 matched applications. Both are valuable; their relationship should be immediately understandable. |
-| **Census introduction** | Carry over your stronger wording about optimizing the survey cycle by directing analysts toward the nonresponse and validation work with the greatest impact. |
+[Unrelated job-search details omitted from the public project record.]
 <!-- END_SOURCE_MESSAGE -->
 
 
@@ -100,7 +94,11 @@ C146-M00632 · 2026-09-30T10:14:13.480000-04:00 · active path
 **Editorial record note:** Selected excerpt or privacy omission; this is not the complete original message.
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-Beyond the opening, Census and OCC are given such a short section where as we spend time on another tier 3 story in the Standard Data Format / Teradata upload logic. This should almost be along the lines of the prior week's Wells Fargo cover letter but with learnings from the Microsoft letter. We want to showcase 1 grand slam story from Wells followed by the Census / OCC home runs followed by portfolio work followed by HITL mindset followed by what I'd bring to tomorrow.  Come on. This needs to be at the level we've been operating.
+[Unrelated job-search details omitted from the public project record.]
+
+We want to showcase 1 grand slam story from Wells followed by the Census / OCC home runs followed by portfolio work followed by HITL mindset followed by what I'd bring to tomorrow.
+
+[Unrelated job-search details omitted from the public project record.]
 <!-- END_SOURCE_MESSAGE -->
 
 
@@ -189,19 +187,7 @@ C146-M00676 · 2026-09-30T13:47:44.774000-04:00 · active path
 **Editorial record note:** Selected excerpt or privacy omission; this is not the complete original message.
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-A few edits: Dear GitHub Hiring Team, 
-I build analytical products around the people who use them: what they need to understand and what they need to do next. I lead that work by setting clear priorities and helping colleagues deliver with confidence. That approach draws me to GitHub’s Director, Technical Program Management role. 
-At Wells Fargo, I led analytics for Collateral Protection Insurance (CPI) and other Consumer Auto remediation programs representing $1B+ in exposure and customer impact. Across seven years of CPI work, I led development, recurring production, and regulatory response for proof-of-insurance intake, redress recalculation, credit-reporting corrections, and tax reporting, supporting consent-order clearance efforts. My validated SAS feeds and dashboard evidence connected complaint handlers and Audit investigators to account-level remediation decisions. 
-I also led 15+ additional remediation workstreams, including tier 1 servicemember benefits and disaster relief efforts, coordinating dependencies across business and control partners, and bringing recommendations to senior Decision Forums. I strengthened delivery through peer review, mentoring, training, and reusable guidance. Getting the answer right mattered. So did making sure it reached the customer correctly and could withstand scrutiny.1 
-At the Census Bureau, I coordinated a six-analyst nightly production workflow and built HTML/JavaScript and Excel/VBA tools that optimized the survey cycle. Analysts could focus on high-impact nonresponse and validation; managers could track progress and reallocate resources as priorities changed. 
-At the OCC, I supported 16 Credit Risk Economists and mentored junior colleagues. I built validated histories covering 875,516 loans for economist-led research on the risks of long-term auto loans, published in the Journal of Credit Risk, where the authors acknowledged my research support. My Tableau views supported model review and stress-testing analysis. 
-My personal portfolio makes that experience explicit. The [Enterprise Credit Decisioning Strategy Simulator](https://github.com/andrew-goad/credit_decisioning_strategy) provides a framework for testing credit-risk strategies before production. I directed AI-assisted development of configurable rules and counteroffer logic using synthetic data, with business requirements and validation evidence available for review. The Power BI model supports version control validation, including data-driven DAX narratives that connect application-level changes to the workstreams, such as mortgage affordability, that drove the result. 
-[Merchant-Sales-Based-Financing](https://github.com/andrew-goad/merchant-sales-based-financing-strategy-simulator) models a product launch using synthetic data: short-term financing repaid through a fixed percentage of daily sales. I defined funding and monitoring requirements, challenged results, and coordinated correction and separate review. Power BI connects merchant sales, liquidity, proposed terms, and DAX-generated decision explanations. 
-I think of this work as TRUTH made visible: tangible evidence of how I think, challenge assumptions, and decide whether a result is ready to use. My [Human-in-the-Loop case study](https://github.com/andrew-goad/andrew-goad/blob/main/Human_in_the_Loop_Analytical_Leadership/Human_in_the_Loop_Analytical_Leadership.pdf) documents how I directed parallel AI-assisted workstreams and separate review while retaining responsibility for the questions, evidence, and final acceptance. 
-At GitHub, I would help TPM turn ambiguous priorities into clear plans and measurable outcomes. I would make dependencies and tradeoffs visible, coach colleagues through difficult decisions, and strengthen the practices that help teams deliver. My goal would be to leave teams better equipped for the next program. 
-I would welcome the opportunity to help GitHub’s teams deliver with that same care and accountability. 
-Warm regards, 
-**Andrew R. Goad**
+[Private career correspondence or résumé preparation omitted from the project history.]
 <!-- END_SOURCE_MESSAGE -->
 
 
@@ -238,22 +224,7 @@ C146-M00852 · 2026-10-01T15:06:06.060438-04:00 · active path
 **Editorial record note:** Selected excerpt or privacy omission; this is not the complete original message.
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-| Priority | Role and application link | Location | Why it deserves your attention |
-|---|---|---|---|
-| **1** | **Bank of America — [Risk Analysis Specialist III](https://careers.bankofamerica.com/en-us/job-detail/26034495/risk-analysis-specialist-iii-multiple-locations)** · **26034495** | Charlotte | **Strongest direct match.** Owns analysis of complex data flows, controls, data integrity, and operational weaknesses. Your CPI requirements, source profiling, validation, regulatory response, and cross-functional problem resolution directly support this remit. Explicitly a senior individual contributor role. |
-| **2** | **Bank of America — [Risk Analysis Specialist III — Reporting & Analytics](https://careers.bankofamerica.com/en-us/job-detail/26034385/risk-analysis-specialist-iii-multiple-locations)** · **26034385** | Charlotte | **Best blend of established experience and current portfolio.** Executive decision support, SQL, dashboards, scalable reporting, controls, and responsible use of AI tools. Your Census, OCC, Wells, Power BI, and HITL stories all have clear relevance. |
-| **3** | **Block — [Staff Product Data Scientist, Lending](https://block.xyz/careers/jobs/5192640008)** · **R0006381** | Remote* | **Strongest portfolio connection.** Credit eligibility, repayment behavior, policy performance, cohort monitoring, customer outcomes, and AI-assisted analytical work. CDS and MSBF give us unusually tangible evidence for this application. |
-| **4** | **Bank of America — [Enterprise Analytics Transformation Senior Project Manager](https://careers.bankofamerica.com/en-us/job-detail/26033862/enterprise-analytics-transformation-senior-project-manager-multiple-locations)** · **26033862** | Charlotte | **Strongest matrix-leadership match.** Coordinates governance, data products, technology, adoption, dependencies, risks, decisions, and executive reporting. Your seven-year CPI leadership and additional remediation workstreams provide the central story. |
-| **5** | **TD — [Audit Manager II — Business Intelligence Engineering](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Charlotte-North-Carolina/Audit-Manager-II---Business-Intelligence-Engineering-_R_1504889)** · **R_1504889** | Charlotte — on-site | **Strong analytics fit despite the audit title.** The specific remit emphasizes dashboards, executive metrics, reporting architecture, SQL, source reconciliation, automation, and data governance. Your Microsoft application is an excellent starting point. |
-| **6** | **TD — [Quality Assurance Manager, Fair & Responsible Banking](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Charlotte-North-Carolina/Quality-Assurance-Manager--Fair---Responsible-Banking--US-_R_1513214)** · **R_1513214** | Charlotte or Greenville — hybrid | **Strong customer-remediation and effective-challenge fit.** Reviews high-risk complaints, performs QA and peer review, identifies trends, and strengthens evidence and review standards. Your Wells work connecting complaint handlers and Audit investigators to remediation decisions is particularly relevant. |
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-| Role | Assessment |
-|---|---|
-| **BofA — [Business Control Manager — AI and Policy Governance and Oversight](https://careers.bankofamerica.com/en-us/job-detail/26033303/business-control-manager-ai-and-policy-governance-and-oversight-multiple-locations)** · **26033303** · Charlotte | **High-value strategic application.** Combines enforcement-action remediation, AI/Copilot governance, requirements, controls, adoption, and executive forums. Your story connects well. The qualification needing the most careful treatment is experience supporting AI governance: your HITL work provides evidence, but should remain clearly distinguished from enterprise AI oversight. [export reference: genui | {"citation":{"ref":"turn78view1"}}] |
-| **Block — [Senior Data Scientist, Risk and Support](https://block.xyz/careers/jobs/5412922008)** · **R0006980** · Remote* | Strong connection to the Airbnb application: operational performance, prioritization, analytical standards, and customer outcomes. Census workforce deployment and Wells delivery leadership translate. Contact-demand forecasting and staffing models make it less direct than Lending, but I would **not** discard it over that transferable-skill difference. [export reference: genui | {"citation":{"ref":"turn80search1"}}] |
-| **BofA — [Business Control Manager: Regulatory Adherence](https://careers.bankofamerica.com/en-us/job-detail/26029871/business-control-manager-regulatory-adherence-multiple-locations)** · **26029871** · Charlotte | Strong fit for requirements interpretation, impact assessment, evidence, effective challenge, executive communication, and matrix leadership. Lower priority because it moves you further toward regulatory oversight and away from analytical product ownership. [export reference: genui | {"citation":{"ref":"turn78view2"}}] |
+[Unrelated job-search details omitted from the public project record.]
 <!-- END_SOURCE_MESSAGE -->
 
 
@@ -291,7 +262,7 @@ C146-M00902 · 2026-10-01T20:15:09.629000-04:00 · active path
 **Editorial record note:** Selected excerpt or privacy omission; this is not the complete original message.
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-let's tailor a resume/cover letter/copy paste job descriptions to this Wells Fargo role:. obviously the MSBF project needs to be a big part of the story - but also tell my Grand Slam and Home Run stories and use the flow that has worked - maybe give me weight to the OCC credit risk work.  position: Senior Risk Analytics Consultant (Merchant Services)
+[Unrelated job-search details omitted from the public project record.]
 <!-- END_SOURCE_MESSAGE -->
 
 
@@ -401,7 +372,7 @@ Preceding visible parent: [C146-M00912](part-10.md#m-5e9a84fa-1166-57a0-8c75-ada
 **Editorial record note:** Selected excerpt or privacy omission; this is not the complete original message.
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-I applied to one more Wells Fargo role: **R-577689 — Senior Risk Analytics Consultant (Merchant Services).** It connects closely with my OCC credit-risk work and my Merchant-Sales-Based-Financing (MSBF) portfolio, which explores merchant funding decisions and ongoing monitoring.
+[Unrelated job-search details omitted from the public project record.]
 <!-- END_SOURCE_MESSAGE -->
 
 

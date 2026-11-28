@@ -736,23 +736,7 @@ The history also records your newly confirmed **ERR → CDS use** and **CDS → 
 
 [Editorial omission: unrelated material between retained excerpts.]
 
-| Candidate | Main adjustment | Files |
-|---|---|---|
-| **Senior Analytics & Applied Data Science — 2 pages** | Three named projects and five substantive portfolio points: MSBF product/application, CDS campaign/version evolution, and SSF statistical workflow | Word (historical reference: `sandbox:[session]/Portfolio_Audit/02_AFTER/RESUMES/Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume.docx`; referenced bytes not established here) · PDF (historical reference: `sandbox:[session]/Portfolio_Audit/02_AFTER/RESUMES/Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume.pdf`; referenced bytes not established here) |
-| **Enterprise Data Strategy & Decision Systems — 3 pages** | Expanded product, Power BI, lifecycle, campaign, and change-explanation treatment; supporting tools retained economically | Word (historical reference: `sandbox:[session]/Portfolio_Audit/02_AFTER/RESUMES/Andrew_R_Goad_Enterprise_Data_Strategy_Decision_Systems_Resume.docx`; referenced bytes not established here) · PDF (historical reference: `sandbox:[session]/Portfolio_Audit/02_AFTER/RESUMES/Andrew_R_Goad_Enterprise_Data_Strategy_Decision_Systems_Resume.pdf`; referenced bytes not established here) |
-| **Credit Risk Modeling & Model Validation — 3 pages** | OCC remains the professional modeling authority; portfolio emphasizes SSF, CDS, MSBF, and the relevant Metro 2 testbed | Word (historical reference: `sandbox:[session]/Portfolio_Audit/02_AFTER/RESUMES/Andrew_R_Goad_Credit_Risk_Modeling_Validation_Resume.docx`; referenced bytes not established here) · PDF (historical reference: `sandbox:[session]/Portfolio_Audit/02_AFTER/RESUMES/Andrew_R_Goad_Credit_Risk_Modeling_Validation_Resume.pdf`; referenced bytes not established here) |
-| **Executive Career & Résumé Tailoring Brief — 3 pages** | Current portfolio descriptions, relationships, and future-use controls synchronized; professional sections preserved | Word (historical reference: `sandbox:[session]/Portfolio_Audit/02_AFTER/PRIVATE_REFERENCE/Andrew_R_Goad_Executive_Career_Resume_Brief.docx`; referenced bytes not established here) · PDF (historical reference: `sandbox:[session]/Portfolio_Audit/02_AFTER/PRIVATE_REFERENCE/Andrew_R_Goad_Executive_Career_Resume_Brief.pdf`; referenced bytes not established here) |
-| **MSBF Professional Positioning — 3 pages** | Replaces the compressed one-page treatment with the product story, P01–P04 roles, original P03 visual, and focused interview options | Word (historical reference: `sandbox:[session]/Portfolio_Audit/02_AFTER/PRIVATE_REFERENCE/Andrew_R_Goad_MSBF_Professional_Positioning.docx`; referenced bytes not established here) · PDF (historical reference: `sandbox:[session]/Portfolio_Audit/02_AFTER/PRIVATE_REFERENCE/Andrew_R_Goad_MSBF_Professional_Positioning.pdf`; referenced bytes not established here) |
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-| Document | Pages before → after | Before-word tokens retained* |
-|---|---:|---:|
-| Senior Analytics | 2 → 2 | **88.3%** |
-| Enterprise Data Strategy | 3 → 3 | **79.9%** |
-| Credit Risk | 3 → 3 | **81.0%** |
-| Private career brief | 3 → 3 | **93.9%** |
-| MSBF private positioning | 1 → 3 | Substantially rewritten |
+[Private career correspondence or résumé preparation omitted from the project history.]
 
 [Editorial omission: unrelated material between retained excerpts.]
 
@@ -778,9 +762,7 @@ Preceding visible parent: [C098-M00087](part-02.md#m-925ba55a-ea10-4076-a4e2-87a
 **Editorial record note:** Selected excerpt or privacy omission; this is not the complete original message. Attachment references: 01_SECOND_LAYER_REVIEW(1).md; Andrew_Goad_Portfolio_Second_Layer_Review_R1_20260911(1).zip; 09_FOCUSED_REAUDIT_REQUIREMENTS(1).md; 07_VISUAL_AND_PARITY_REVIEW(1).md; 05_CLAIM_BOUNDARY_SCAN(1).json; 06_SYNTHESIS_CLAIM_READINESS_LEDGER(1).csv; 04_BASELINE_CHAIN_COMPARISON(1).csv; 04_BASELINE_AUTHORITY_ASSESSMENT(1).md; 03_CONTROL_MATRIX(1).csv; 01_INDEPENDENT_PORTFOLIO_RESUME_AUDIT_REPORT(1).md; 02_FINDINGS_REGISTER(1).csv; 00_DISPOSITION(1).md; Andrew_Goad_Portfolio_Resume_Independent_Audit_Results_20260911.zip(1).sha256; Andrew_Goad_Portfolio_Resume_Independent_Audit_Results_20260911(1).zip; SECOND_LAYER_VERIFICATION(1).json; selected_source_anchors(1).json; actual_document_claim_map_check(1).json; hyperlink_before_after(1).json; 03_CAREER_ARC_AND_GITHUB_CONTENT_BRIEF(1).md; 04_RETURN_TO_RESUME_AND_AUDIT_CHATS(1).md
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-The problem is the identity of the comparison source. The documents under `01_BEFORE` are an **intermediate OCC/MSBF baseline refresh**, not the original independently approved résumé baselines. The package nevertheless describes the included before-files as original or accepted in its top-level orientation. The normal governing rule is that approved baselines remain controlling, with approximately 85–90% preservation and 10–15% edge tailoring unless Andrew explicitly requests a baseline redesign.
-
-[Editorial omission: unrelated material between retained excerpts.]
+[Private career correspondence or résumé preparation omitted from the project history.]
 
 ### MSBF
 
@@ -788,158 +770,12 @@ The problem is the identity of the comparison source. The documents under `01_BE
 
 The package now gives appropriate prominence to MSBF as an independent merchant-financing product demonstration and first-class credit-risk application. It correctly distinguishes P01–P04, merchant narratives, funded progression, structure-search improvement, review versus authorization, and the separate funded-path metric.
 
-[Editorial omission: unrelated material between retained excerpts.]
-
-Within the exact synthetic/non-production scope audited here, the September 10 stable v2.1.0 release evidence supports superseding older pending or release-candidate status. It does not establish commercial adoption, real lending, customer outcomes, streaming infrastructure, or employer deployment.
-
-[Editorial omission: unrelated material between retained excerpts.]
+[Private career correspondence or résumé preparation omitted from the project history.]
 
 - ERR → CDS: owner-confirmed use, not exact source-version certification.
 - CDS → MSBF: method adaptation, not identical code reuse.
 - ICR → TVM: conceptual adjacency only.
 - FDI → flagship projects: analytical philosophy, not implemented integration.
 
-[Editorial omission: unrelated material between retained excerpts.]
-
-| Role familyAppropriate portfolio order      |                                                                      |
-| ------------------------------------------- | -------------------------------------------------------------------- |
-| General senior analytics / decision systems | MSBF → CDS → SSF                                                     |
-| Enterprise data / BI / analytical products  | MSBF and CDS lead; SSF adds statistical breadth                      |
-| Credit risk / modeling / validation         | OCC professional evidence leads; SSF, CDS, MSBF, and Metro 2 support |
-| Furnishing / remediation                    | Metro 2 moves forward; ICR/TVM support professional CPI evidence     |
-| Data quality / change diagnostics           | FDI and ERR remain economic supporting proof                         |
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-```text
-Senior Analytics résumé                  2 pages
-Enterprise Data Strategy résumé          3 pages
-Credit Risk Modeling résumé              3 pages
-Executive Career Brief                   3 pages
-MSBF Professional Positioning            3 pages
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-| ArtifactIndependent disposition           |                                                                               |
-| ----------------------------------------- | ----------------------------------------------------------------------------- |
-| Senior Analytics résumé                   | `PASS_WITH_MINOR_CORRECTION` within overall hold                              |
-| Enterprise Data Strategy résumé           | `HOLD_FOR_CORRECTION`                                                         |
-| Credit Risk Modeling & Validation résumé  | `HOLD_FOR_CORRECTION`                                                         |
-| Executive Career & Résumé Tailoring Brief | `PASS_WITH_OBSERVATIONS`, not yet governing                                   |
-| MSBF Professional Positioning             | `PASS_WITH_OBSERVATIONS`                                                      |
-| Updated working records and language bank | `HOLD_FOR_CORRECTION` because `SYN::CDS::02` propagates the S1 wording defect |
-| Seventeen new synthesis claims            | 16 `READY_QUALIFIED`; 1 `READY_WITH_CORRECTION`                               |
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-It now presents your work as **analytical products that someone can configure, investigate, understand and use**, rather than eight repositories competing for space. CDS receives appropriate credit for its executed campaign and development work; MSBF becomes a financing-product and account-lifecycle application; SSF retains its complete statistical workflow; and Metro 2 makes your furnishing expertise tangible. The supporting tools have useful roles without being forced into flagship positions. That interpretation is supported by the included handoffs and owner clarifications.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-**I also found a genuine document regression:** the candidate résumés lost their direct portfolio-section and MSBF hyperlinks. There are three other bounded wording, traceability and grouping corrections described below.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-This is a separate, source-based review—not the designated Independent Résumé Audit’s acceptance decision. I also helped develop the earlier MSBF framing, so I am not claiming organizational independence from that prior work.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-| ProjectThe question it makes inspectableThe differentiated professional signal |                                                                                                                 |                                                                                       |
-| ------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| **MSBF**                                                                       | What financing can this merchant support, why was the decision made, and what follows funding?                  | Credit-product design, decision intelligence and account-lifecycle accountability     |
-| **CDS**                                                                        | What changes when credit strategies or the synthetic foundation change?                                         | Configurable experimentation, campaign execution and explained analytical development |
-| **SSF**                                                                        | When does modeled attrition emerge, and how do configured sensitivities change predictions for the same cohort? | Applied statistical workflow and disciplined scenario interpretation                  |
-| **Metro 2**                                                                    | How would reporting-remediation treatments affect linked attributes, and which cases still require follow-up?   | Furnishing-domain depth and longitudinal treatment design                             |
-| **FDI / ERR**                                                                  | What deserves investigation before analysis, and what changed between data versions?                            | Reusable data-fitness and change-diagnostic tools                                     |
-| **ICR / TVM**                                                                  | How should coverage evidence and elapsed time affect a remediation calculation?                                 | Specialized customer-treatment and financial-method reasoning                         |
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-All three before-files contained the page-one LinkedIn/GitHub links, a repeated GitHub profile link at the portfolio section, and a clickable MSBF project title. All three after-files retain only the two page-one links.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-The portfolio-section URL is now plain text, and the MSBF title no longer provides a direct click-through. An unused hyperlink relationship left inside the DOCX does not make the visible title clickable. **The same regression appears in the exported PDFs.** Before/after inspection evidence (historical reference: `sandbox:[session]/Andrew_Goad_Portfolio_Second_Layer_Review_R1_20260911/evidence/hyperlink_before_after.json`; referenced bytes not established here)
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-The Credit Risk résumé’s MSBF bullet says:
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-### MSBF: the broader product story is now right
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-**The Enterprise treatment is the best-balanced current presentation of MSBF.**
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-Its four points cover product development, the interactive credit-risk application, policy improvement and operational follow-through. The cash-flow foundation remains substantive; Power BI becomes the application through which a user understands the product; and the funded-account lifecycle is part of the delivery rather than a disconnected appendix.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-The private three-page positioning document is also substantially more useful. Its second page puts the accepted P03 visual beside the walkthrough. A reader can see the merchant’s request, evidence, decision, performance and servicing context together.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-**That is stronger than saying either “built a financing simulator” or “built four dashboards.”**
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-One opportunity remains in the two-page résumé. Its two MSBF bullets now describe the product and interactive experience well, but the explicit policy-challenge achievement has disappeared. The prior entry named the correction; the new one does not.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-I would not restore the old metric-heavy treatment. For credit-strategy targets, a short clause such as **“including redesigned constrained-counteroffer logic”** would keep your consequential decision visible within the product description.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-Also preserve these distinctions in future public copy: a new independent product demonstration is not a commercial lending launch; configurable population design is not qualification of arbitrary campaigns; and interactive daily synthetic analytics is not a streaming production feed. The current sources preserve those boundaries without withdrawing the product’s value.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-Your Census experience describes automatically generated management/industry narratives. Your OCC experience connects analytical evidence to decision-ready views and explanations. Wells Fargo adds Decision Forums and reporting feeds. CDS now supplies an application-level **Analyst Interpretation**, and MSBF supplies the merchant evidence/decision/account narrative.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-**The selection is defensible:** MSBF, CDS and SSF provide differentiated evidence rather than three copies of “Python, SQL and governance.”
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-I would improve direct links and project grouping before adding more content. The continuation labels **“Interactive credit-risk intelligence”** and **“Governed model-version evolution”** rely on adjacency to identify MSBF and CDS. A subtle parent-project cue could help a reader scanning bold labels alone.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-MSBF has enough room to show the product, application, improvement and operational consequences; CDS and SSF add distinct capabilities. The supporting-tools grouping repair is small.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-The SSF/CDS/MSBF/Metro 2 selection is sensible for the stated modeling/validation orientation while OCC remains the professional authority. Correct the comparison label and restore proof links.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-For specific credit-strategy roles, MSBF/CDS may lead; for furnishing roles, Metro 2 may lead. That is role-specific selection, not a reason to rebuild the entire portfolio ranking.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-The MSBF positioning sheet is markedly more usable than the prior one-page treatment. The career brief is still dense, but that is less consequential for a private evidence reference than for an employer-facing résumé.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-**MSBF explains a financing decision and account lifecycle.**
-**CDS explains strategy tradeoffs and analytical version changes.**
-**SSF explains time-to-event behavior and scenario sensitivity.**
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-The owner-confirmed **ERR → CDS use** and **CDS → MSBF counteroffer-method adaptation** are valuable. They demonstrate reuse and learning across projects.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-The accepted MSBF P03 example and CDS Release Impact Explorer are strong potential front-door assets. They show something the user can understand and investigate.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-**Keep the synthesis. Repair the links, comparison label and source-ID display; separate the supporting-tools grouping; and consider the short SSF-purpose and MSBF-redesign clauses.**
+[Private career correspondence or résumé preparation omitted from the project history.]
 <!-- END_SOURCE_MESSAGE -->

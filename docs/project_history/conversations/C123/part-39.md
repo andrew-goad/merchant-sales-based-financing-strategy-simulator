@@ -1186,9 +1186,7 @@ C123-M00490 · 2026-10-16T14:19:11.459359-04:00 · active path
 Preceding visible parent: [C123-M00489](part-39.md#m-b1b4cedc-deb8-4b25-95c0-a1c13fc5f2d4)
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-**I agree—this is ready to move into publication preparation.** The dashboard now demonstrates Tableau visualization, matched-scenario risk analysis, interactive investigation, segment sensitivity, and source-backed narrative interpretation. That's a compelling combination for a Bank of America Global Risk Management audience.
-
-Given your 3:30 p.m. Eastern deadline, I would keep the GitHub update focused: **three screenshots, a concise README section, a Tableau Public link, and a short interviewer email.** No new dashboard features or redesign.
+[Private career correspondence or résumé preparation omitted from the project history.]
 
 ## The three screenshots I'd publish
 
@@ -1268,14 +1266,12 @@ Selected decision-pairing concentration (historical reference: `tableau_github_a
 1. **Publish the Tableau workbook:** In Tableau Public, use **Server → Tableau Public → Save to Tableau Public As**. Confirm the published view works in a browser. Tableau Public is publicly accessible, so verify the workbook contains only intended synthetic/public data.
 2. **Add the screenshots:** Upload the two PNGs from the ZIP to `tableau_github_assets/` in your GitHub repository.
 3. **Update the README:** Add the section above, replacing the Tableau URL placeholder with the actual published link.
-4. **Capture Merchant 003:** Optional for today's deadline. It can be added after the interview follow-up rather than delaying publication.
+
+[Private career correspondence or résumé preparation omitted from the project history.]
+
 5. **Verify:** Open the GitHub README in a private browser window, confirm both images display, and click through to Tableau.
 
-One important point: I would **not delay your Bank of America follow-up for the third screenshot**. The two existing images already demonstrate the portfolio and interactive risk-investigation capabilities.
-
-For the interviewer email, I'd keep the message brief and make the work relevant to the Risk Analysis Manager discussion—not present it as merely a Tableau exercise. The strongest framing is that you've built an interactive, explainable risk-analysis workflow connecting portfolio indicators, scenario sensitivity, and application-level evidence.
-
-**The immediate next step is publishing the Tableau Public workbook and getting its URL.** Once you have that link, we can finalize the GitHub wording and interviewer message quickly.
+[Private career correspondence or résumé preparation omitted from the project history.]
 <!-- END_SOURCE_MESSAGE -->
 
 

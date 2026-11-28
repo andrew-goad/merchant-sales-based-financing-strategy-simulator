@@ -153,7 +153,7 @@ C137-M00366 · 2026-09-18T21:39:31.415823-04:00 · active path
 **Editorial record note:** Selected excerpt or privacy omission; this is not the complete original message.
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-The cover letter tells the strongest TreviPay story through three layers: your Wells Fargo strategy/execution judgment, OCC credit-risk and pricing research, and the current **Merchant Credit Intelligence** platform as inspectable B2B merchant-financing evidence. It is about **3,200 characters including the header**, under our 4,000-character standard.
+[Unrelated job-search details omitted from the public project record.]
 <!-- END_SOURCE_MESSAGE -->
 
 
@@ -234,7 +234,7 @@ C137-M00416 · 2026-09-20T00:02:31.433734-04:00 · active path
 
 Preceding visible parent: [C137-M00415](part-02.md#m-8fd1746d-0853-4ca4-9520-4d93c90f52bf)
 
-**Editorial record note:** Selected excerpt or privacy omission; this is not the complete original message. Attachment references: Andrew_R_Goad_Wells_Fargo_Sr_Lead_AI_Solutions_Consultant_Cover_Letter.pdf
+**Editorial record note:** Selected excerpt or privacy omission; this is not the complete original message. Attachment references: [Private attachment name omitted]
 
 <!-- BEGIN_SOURCE_MESSAGE -->
 Remember I had provided this updated version prior to that last adjustment: My public GitHub portfolio is a working demonstration of how I believe AI-enabled decision systems should be built. Two flagship SQL projects span credit strategy and merchant sales-based financing, with configurable strategy evaluation, counteroffer gates, and daily account monitoring. Connected Power BI views let users trace version-change reconciliation and portfolio and cohort trends to the evidence and rationale behind individual decisions. AI accelerated implementation, testing, documentation, and iteration, but I retained ownership of requirements, validation, and final acceptance—and published the code, business requirements, validation results, and AI conversation records so the work can be examined and challenged rather than treated as a black box.

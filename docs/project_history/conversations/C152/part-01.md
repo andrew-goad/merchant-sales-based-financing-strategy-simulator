@@ -172,7 +172,7 @@ C152-M00277 · 2026-10-05T08:49:12.423000-04:00 · active path
 **Editorial record note:** Selected excerpt or privacy omission; this is not the complete original message.
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-are you counting that First Citizens in the 89 and 110? it should not be included for the current cumulative submitted / total jobs and statistics. we can archive the cover letter / resume for reference purposes to assist future builds, but it should not be included in this recent tracking. next I'd like to work on a linkedin post. i'd like the focus of the post to be process oriented. how I went from leap 11 to my latest resume baseline. how i then created a framework to scale and make sure we stayed on track while scaling. I'd like this to be marketable and informative. i'd like it to be tight. we don't have to dive into every detail and more importantly, i'd like an impactful carousel to accompany it. this should be highly polished and attractive and stop folks in their tracks level. i'd also like to credit Muhammad for assistance in reviewing my resume and impacting i think it was leap 12. i offered and he asked me to tag him. while his effort did enhance, i don't want that to be the dominant theme, but part of the theme. the other part was the 8 applications I assisted writing, along with my linkedin writings, (the lessons and additional context you learned there) and focusing which then also went into leap 12. then we started reviewing job boards slowly and creating additional applications which we audited and then used to elevate leap 13 / 14. finally we continued batch running and auditing and building guardrails/grading/consistency to ensure we stayed on message. i think we published significant before / after reports, summaries that we can lean on. we don't have to stick to those aesthetics but want to make this as nice as my HITL presentation. this should be a professional process carousel that leans into KPIs and impactful change showcases.
+[Unrelated job-search details omitted from the public project record.]
 <!-- END_SOURCE_MESSAGE -->
 
 
@@ -208,7 +208,7 @@ C152-M00299 · 2026-10-05T09:36:45.739000-04:00 · active path
 **Editorial record note:** Selected excerpt or privacy omission; this is not the complete original message.
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-you are missing the point significantly. cover page: "Go Tell it on the Mountain. Over the Hills and ev'rywhere." Case study on resume refinement and scaling applications. Use a sun shining over the mountaintop front display that is highly marketable with my actual resume being held up like the ten commandments.   next pages. submissions broken down by resume leap version used and the cover letter and resume grades and number of submissions per day. then get into the brief, but impactful expose of how we got from A-> B with impactful before/after presentations from our reports. carry the aesthetics from our cover across the report. do not just mimic the HITL theme. this should be distinct and memorable and high level, based in data and a powerful story arc.
+[Unrelated job-search details omitted from the public project record.]
 <!-- END_SOURCE_MESSAGE -->
 
 

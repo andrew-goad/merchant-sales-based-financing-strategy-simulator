@@ -8,6 +8,7 @@ Follow the questions, decisions, corrections and handoffs behind the project. Th
 |---|---|
 | How did the project develop? | [Development story and chronology](CHRONOLOGY.md) |
 | How did human judgment change the work? | [Human-in-the-Loop evidence guide](HITL_guide.md) · [35-page case study](https://github.com/andrew-goad/andrew-goad/blob/main/Human_in_the_Loop_Analytical_Leadership/Human_in_the_Loop_Analytical_Leadership.pdf) |
+| Which decisions changed financing and monitoring? | [Selected decision notes](../AI_COLLABORATION.md) |
 | Where is the original dialogue? | [Conversation directory](CONVERSATIONS.md) · [Search and reading instructions](SEARCH_AND_READING.md) |
 | What is covered, and what remains uncertain? | [Coverage and provenance](COVERAGE_AND_PROVENANCE.md) · [Archive transition](LEGACY_RECONCILIATION.md) |
 

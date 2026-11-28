@@ -15,24 +15,7 @@ C123-M00117 · 2026-09-10T11:24:59.733136-04:00 · active path
 Preceding visible parent: [C123-M00116](part-11.md#m-2761a7e1-dff9-40ac-a988-c682c37c8a45)
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-## The resume-chat handoff is ready
-
-**Upload the complete ZIP to your resume chat and use the included launch prompt.** The package contains the project story, your documented contributions, measured results with their proper scope, draft resume language, interview stories, and the underlying source material.
-
-### Deliverables
-
-| File | Purpose |
-|---|---|
-| **Complete MSBF resume handoff ZIP (historical reference: `sandbox:[session]/MSBF_RESUME_HANDOFF_R1_20260910.zip`; referenced bytes not established here)** | **Primary deliverable.** Includes the complete briefing, source snapshots, metrics, stage map, drafting options, interview stories and accepted visual examples. Approximately **2.1 MB**. |
-| **Single-file resume-chat ingestion document (historical reference: `sandbox:[session]/MSBF_RESUME_CHAT_INGESTION.md`; referenced bytes not established here)** | **15,355 words** combining the authored briefing material into one document. Useful when the receiving chat handles a single text file more easily than a ZIP. |
-| **14-page Word briefing (historical reference: `sandbox:[session]/MSBF_RESUME_SOURCE_BRIEF_R1_20260910.docx`; referenced bytes not established here)** | Reader-friendly core dossier, recommended resume treatment, and an accepted P03 screenshot with proof links. |
-| **Copy/paste prompt for the resume chat (historical reference: `sandbox:[session]/01_PROMPT_FOR_RESUME_CHAT.md`; referenced bytes not established here)** | Directs the receiving chat to integrate this project with your existing resume and target role, rather than restart your professional history. |
-
-Package verification (historical reference: `sandbox:[session]/MSBF_RESUME_HANDOFF_R1_20260910_VALIDATION.json`; referenced bytes not established here) · SHA-256 sidecar (historical reference: `sandbox:[session]/MSBF_RESUME_HANDOFF_R1_20260910.zip.sha256`; referenced bytes not established here)
-
-## The professional story it equips your resume chat to tell
-
-My recommended framing is:
+[Private career correspondence or résumé preparation omitted from the project history.]
 
 > **You designed and delivered an independent, AI-assisted merchant-credit decision and portfolio-intelligence system that connects business evidence, cash-flow capacity, governed financing alternatives, explicit decision authority, operational controls and business-facing explanation.**
 
@@ -50,7 +33,7 @@ The package includes selected visible owner statements showing that you challeng
 
 Module 1 receives its own detailed treatment rather than being described as background data preparation. The dossier covers merchant/request generation, POS and settlement behavior, deposit/liquidity history, source quality, as-of features, obligations and capacity, resilience, comparative risk/loss, unit economics, acquisition attribution and consumption contracts.
 
-The **31-entry capability appendix** gives the resume chat each stage’s business question, delivered mechanism, professional relevance, boundaries and exact source companion. This should help it select meaningful evidence for your target role instead of filling bullets with generic technical terminology.
+[Private career correspondence or résumé preparation omitted from the project history.]
 
 ### 3. P03 as a distinctive decision-intelligence capability
 
@@ -76,31 +59,14 @@ The package records the actual published successor and release closure, includin
 
 The release metadata records publication on **September 10, 2026**, and the owner’s Windows evidence records **four successful hosted-package extractions with zero extracted-file read failures**. These are tangible delivery results, distinct from production deployment or lender adoption. [export reference: filecite | turn34file0 | L29-L37] [export reference: filecite | turn35file0 | L7-L10]
 
-## What is inside the package
-
-The authored material includes a comprehensive project-and-achievement dossier; **38 scoped metrics and claims** with safe wording and misleading interpretations to avoid; the **31-entry stage map**; balanced and compact resume entries; **six role-specific treatments**; an additional bullet bank; and **eight interview stories** with likely follow-up questions.
-
-The role treatments cover senior credit risk/strategy, analytics leadership, Power BI/decision intelligence, analytics engineering, governance/validation, and credit-decision product ownership.
-
-There are also **25 purpose-labeled proof links**, machine-readable JSON registers, **62 source records**, and **six unchanged accepted visual examples**. The receiving chat therefore has both drafting material and an evidence trail—not just a summary it must accept on faith.
-
-## Important distinctions preserved for the resume writer
-
+[Private career correspondence or résumé preparation omitted from the project history.]
 The package prevents several ways this story could accidentally become weaker or overstated.
 
 It separates **software-version improvement**, **matched macro-scenario differences**, and **eight-profile strategy sensitivity**. For example, the accepted profile analysis produced substantial candidate/amount sensitivity, but **no high-level decision-outcome migration across the 1,500 paths**. That is useful evidence of disciplined interpretation, not a reason to invent a stronger optimization claim. [export reference: filecite | turn38file2 | L94-L100]
 
 It also distinguishes your ownership from a claim of sole manual authorship; project assurance from an external audit engagement; source-owned explainability from a trained AI lending model; and simulated funding from actual originations. These qualifications are built into the drafting guidance so the resume can remain forceful without implying accomplishments the evidence does not establish.
 
-## How to pass it to the resume chat
-
-Attach **`MSBF_RESUME_HANDOFF_R1_20260910.zip`** and paste the included resume-chat prompt (historical reference: `sandbox:[session]/01_PROMPT_FOR_RESUME_CHAT.md`; referenced bytes not established here).
-
-The prompt asks that chat to use its existing knowledge of your resume and target role to produce a featured-project entry, a compact alternative, a professional-summary/LinkedIn insert, and a 60–90-second interview story. It specifically instructs the chat **not to attribute this independent project to Wells Fargo, OCC or another employer**, and not to ask you to repeat information already available in that conversation.
-
-The handoff’s source copies, numerical relationships, internal references and archive contents were checked; all **14 Word pages** were rendered and inspected. The original R6 and release-closure archives remain unchanged.
-
-**The intended takeaway for a hiring manager is that you can challenge a credit decision, engineer the evidence and controls behind it, explain it clearly, and carry the resulting work through a governed delivery—not simply produce an analysis and hand it off.**
+[Private career correspondence or résumé preparation omitted from the project history.]
 <!-- END_SOURCE_MESSAGE -->
 
 

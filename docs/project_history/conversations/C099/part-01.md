@@ -55,19 +55,7 @@ ICR / TVM	Supporting status could imply little professional value	Specialized co
 
 [Editorial omission: unrelated material between retained excerpts.]
 
-Senior Analytics & Applied Data Science — 2 pages	Three named projects and five substantive portfolio points: MSBF product/application, CDS campaign/version evolution, and SSF statistical workflow	Word · PDF
-Enterprise Data Strategy & Decision Systems — 3 pages	Expanded product, Power BI, lifecycle, campaign, and change-explanation treatment; supporting tools retained economically	Word · PDF
-Credit Risk Modeling & Model Validation — 3 pages	OCC remains the professional modeling authority; portfolio emphasizes SSF, CDS, MSBF, and the relevant Metro 2 testbed	Word · PDF
-Executive Career & Résumé Tailoring Brief — 3 pages	Current portfolio descriptions, relationships, and future-use controls synchronized; professional sections preserved	Word · PDF
-MSBF Professional Positioning — 3 pages	Replaces the compressed one-page treatment with the product story, P01–P04 roles, original P03 visual, and focused interview options	Word · PDF
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-Senior Analytics	2 → 2	88.3%
-Enterprise Data Strategy	3 → 3	79.9%
-Credit Risk	3 → 3	81.0%
-Private career brief	3 → 3	93.9%
-MSBF private positioning	1 → 3	Substantially rewritten
+[Private career correspondence or résumé preparation omitted from the project history.]
 
 [Editorial omission: unrelated material between retained excerpts.]
 
@@ -93,7 +81,7 @@ Preceding visible parent: [C099-M00019](part-01.md#m-821cbb9c-b6ed-44b8-8b34-aa2
 **Editorial record note:** Selected excerpt or privacy omission; this is not the complete original message.
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-The problem is the identity of the comparison source. The documents under `01_BEFORE` are an **intermediate OCC/MSBF baseline refresh**, not the original independently approved résumé baselines. The package nevertheless describes the included before-files as original or accepted in its top-level orientation. The normal governing rule is that approved baselines remain controlling, with approximately 85–90% preservation and 10–15% edge tailoring unless Andrew explicitly requests a baseline redesign. [export reference: filecite | turn0file14 | L112-L128]
+[Private career correspondence or résumé preparation omitted from the project history.]
 
 [Editorial omission: unrelated material between retained excerpts.]
 
@@ -116,34 +104,7 @@ Within the exact synthetic/non-production scope audited here, the September 10 s
 
 [Editorial omission: unrelated material between retained excerpts.]
 
-| Role family | Appropriate portfolio order |
-|---|---|
-| General senior analytics / decision systems | MSBF → CDS → SSF |
-| Enterprise data / BI / analytical products | MSBF and CDS lead; SSF adds statistical breadth |
-| Credit risk / modeling / validation | OCC professional evidence leads; SSF, CDS, MSBF, and Metro 2 support |
-| Furnishing / remediation | Metro 2 moves forward; ICR/TVM support professional CPI evidence |
-| Data quality / change diagnostics | FDI and ERR remain economic supporting proof |
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-```text
-Senior Analytics résumé                  2 pages
-Enterprise Data Strategy résumé          3 pages
-Credit Risk Modeling résumé              3 pages
-Executive Career Brief                   3 pages
-MSBF Professional Positioning            3 pages
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-| Artifact | Independent disposition |
-|---|---|
-| Senior Analytics résumé | `PASS_WITH_MINOR_CORRECTION` within overall hold |
-| Enterprise Data Strategy résumé | `HOLD_FOR_CORRECTION` |
-| Credit Risk Modeling & Validation résumé | `HOLD_FOR_CORRECTION` |
-| Executive Career & Résumé Tailoring Brief | `PASS_WITH_OBSERVATIONS`, not yet governing |
-| MSBF Professional Positioning | `PASS_WITH_OBSERVATIONS` |
-| Updated working records and language bank | `HOLD_FOR_CORRECTION` because `SYN::CDS::02` propagates the S1 wording defect |
-| Seventeen new synthesis claims | 16 `READY_QUALIFIED`; 1 `READY_WITH_CORRECTION` |
+[Private career correspondence or résumé preparation omitted from the project history.]
 <!-- END_SOURCE_MESSAGE -->
 
 
@@ -409,31 +370,7 @@ Preceding visible parent: [C099-M00042](part-01.md#m-bbb219d6-63df-4d54-8110-d17
 **Editorial record note:** Selected excerpt or privacy omission; this is not the complete original message.
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-The review was correctly bounded to three public passages: the LinkedIn targeted-furnishing bullet, the Credit Risk résumé’s SSF paragraph, and the Enterprise résumé’s MSBF paragraph. L8-04 and L8-05 remained `KEEP`; the Senior résumé, seven other LinkedIn fields, accepted GitHub career material, and four private controls remained unchanged. [export reference: filecite | turn28file3 | L48-L56]
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-| Target | Factual and ownership assurance | Narrative effectiveness | Implementation and production | Verdict |
-|---|---:|---:|---:|---:|
-| **L8-01 — LinkedIn reusable strategy** | `PASS` | `PASS` | `PASS` | **`PASS`** |
-| **L8-02 — Credit Risk SSF paragraph** | `PASS` | `PASS` | `PASS` | **`PASS`** |
-| **L8-03 — Enterprise MSBF paragraph** | `PASS` | `PASS` | `PASS` | **`PASS`** |
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-## L8-03 — Enterprise MSBF Operational Follow-Through
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-The revised page-three paragraph reads:
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-> **Operational follow-through:** Connected 130 funded scenario paths to 120 days of monitoring, intervention, permitted synthetic servicing and reconciliation; published stable v2.1.0 with source-linked executive and practitioner evidence. Full-population narrative QA made decision explanations reviewable across all 1,500 application-scenario paths.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-The complete page preserves the independent, synthetic, non-production qualifier directly above the project material. [export reference: filecite | turn30file0 | L12-L28]
+[Private career correspondence or résumé preparation omitted from the project history.]
 
 [Editorial omission: unrelated material between retained excerpts.]
 
@@ -461,15 +398,7 @@ The `stable v2.1.0` phrase was already present in the accepted predecessor. This
 
 [Editorial omission: unrelated material between retained excerpts.]
 
-### Narrative result
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-The new final sentence is materially better than:
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-> `Narrative QA covers all 1,500 application-scenario paths.`
+[Private career correspondence or résumé preparation omitted from the project history.]
 
 [Editorial omission: unrelated material between retained excerpts.]
 
@@ -484,27 +413,7 @@ The predecessor supplied only a coverage count. The candidate explains why the c
 
 [Editorial omission: unrelated material between retained excerpts.]
 
-### Production result
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-The paragraph retains its original lead-in, font, style, and layout properties. The résumé remains three pages. The added wording fits cleanly on page 3 without moving the next project, education, or toolkit sections into an inferior layout. The rendered page shows no clipping, overlap, broken glyphs, split bullets, or excess compression. [export reference: filecite | turn30file0 | L11-L73]
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-**Exact accepted identities**
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-```text
-DOCX
-3f8fbaacc2fba8fec155fa9524107e849ec011ca40be7f73edc4b8f80a47dec8
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-PDF
-82c29f5ee8763264da20d88ca6bf0506b9950835c1c2bcfaecea59d6dbf165be
-```
+[Private career correspondence or résumé preparation omitted from the project history.]
 
 [Editorial omission: unrelated material between retained excerpts.]
 

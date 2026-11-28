@@ -410,7 +410,7 @@ C123-M00167 · 2026-09-11T11:42:58.739000-04:00 · active path
 Preceding visible parent: [C123-M00166](part-16.md#m-e5f47fe1-8553-4b93-b18e-a5ccfe92d2b3)
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-This MSBF project was an idea I had after an interview case study with EXL Service for the role of Credit Risk & Analytics Manager. I also interviewed with EXL Service for a Senior Credit Risk Analyst position. Despite multiple rounds of interviews, I did not get either role with EXL Service. I continued to work on this MSBF work though, and I think it may be an opportunity to reconnect with those hiring managers and see if there is an opportunity.
+[Private career correspondence or résumé preparation omitted from the project history.]
 <!-- END_SOURCE_MESSAGE -->
 
 
@@ -422,31 +422,7 @@ C123-M00168 · 2026-09-11T11:43:00.017580-04:00 · active path
 Preceding visible parent: [C123-M00167](part-16.md#m-d9ddf4d3-fce4-4a59-b731-86a1c9bc6a41)
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-Yes—I think this is a **good reason to reconnect**, particularly because MSBF is not just “something you built after being rejected.” It is tangible evidence that you took a business problem raised during that interview process and continued developing your thinking into a substantial, inspectable analytical product.
-
-The key is to avoid framing the outreach as **“I didn't get the job, but look what I built.”** Instead, frame it as:
-
-> **Our conversations stayed with me. I kept developing the problem afterward, and it ultimately became this.**
-
-That communicates intellectual curiosity, persistence, and follow-through without sounding like you are asking them to reconsider an old hiring decision.
-
-I would send something brief like:
-
-> Hi [Name] — I hope you're doing well. I interviewed with EXL some time ago for the Credit Risk & Analytics Manager / Senior Credit Risk Analyst opportunities, and one of the case-study discussions stayed with me afterward. I continued developing the underlying ideas independently, and that work ultimately grew into a merchant sales-based financing credit-intelligence project that I recently published.
->
-> It now connects merchant cash-flow evidence, financing structure/counteroffer search, explicit decision authority, monitoring and servicing, along with a Power BI application that explains individual decisions and account journeys.
->
-> I thought you might find it interesting given where the idea began: [GitHub link]
->
-> I've continued looking for senior credit-risk and analytics opportunities where this combination of credit judgment, analytical engineering and decision intelligence would be useful. If there is a current or upcoming need at EXL where that background could fit, I'd welcome the opportunity to reconnect.
-
-I would **not attach a résumé initially** unless LinkedIn/email conventions make that natural. Give them the project link and make the message about the evolution of the work. If they respond positively, then send the newly accepted résumé targeted to the opportunity.
-
-There is also a strategic advantage here: because they interviewed you through multiple rounds, **you are not a cold applicant**. They already invested time assessing you. The new information is that since those interviews you have created substantial, visible evidence directly related to the kind of work they were evaluating.
-
-Before sending anything, though, I would do one more thing: **look at EXL's current credit-risk/analytics openings and the backgrounds/current roles of the hiring managers you interviewed with.** If there is an active role that fits, the outreach can be considerably sharper than a general “keep me in mind” note. If there isn't, the relationship-reopening version above is appropriate.
-
-If you want, I can search EXL's **current openings now**, identify which ones best fit your newly strengthened résumé/portfolio, and then we can tailor the reconnection message around an actual opportunity rather than approaching them generically.
+[Private career correspondence or résumé preparation omitted from the project history.]
 <!-- END_SOURCE_MESSAGE -->
 
 
@@ -472,77 +448,11 @@ C123-M00170 · 2026-09-11T11:44:36.443271-04:00 · active path
 Preceding visible parent: [C123-M00169](part-16.md#m-5fc13e54-29b3-4262-877c-e750b3e132c0)
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-This changes my recommendation materially: **Rishabh is an unusually good person to reconnect with, but the message should acknowledge that you already showed him an early MSBF build.**
-
-The email chain shows a real progression. On July 25, after the Credit Risk & Analytics Manager discussion, you told him you had researched the client's merchant sales-based financing business and developed an enterprise architecture and strategy framework. You specifically framed it as connecting strategy to disciplined execution. [export reference: filecite | turn59file0 | L2-L3]
-
-Then on July 28, Rishabh responded that he would review the materials and that EXL was still discussing the profiles/next steps. [export reference: filecite | turn59file0 | L2-L2]
-
-Most importantly, on July 29 you **already sent him the GitHub repository** and described what was then an early MSBF state: Module 1 complete, Module 2 still the “next build.” [export reference: filecite | turn59file0 | L2-L2]
-
-That gives us a much better reconnection hook than the one I suggested previously.
-
-## The story to Rishabh should be: “You saw the beginning; I finished it.”
-
-You should **not** say:
-
-> “Our conversation inspired me to build this project…”
-
-because he already knows that. You told him exactly that in July.
-
-Instead, the new information is substantial:
-
-**When Rishabh last saw MSBF:** you had built the foundation and told him Module 2 was next.
+[Private career correspondence or résumé preparation omitted from the project history.]
 
 **What exists now:** the system has progressed through financing structure search and counteroffers, explicit review/authorization authority, funded-account monitoring and servicing, strategy analysis, Power BI decision intelligence, P03 merchant-level explanations, cohort reporting, documentation, and a published stable successor.
 
-That is a very natural reason to contact him again.
-
-### I would send this
-
-**Subject:** MSBF follow-up — from our EXL discussion to the completed platform
-
-> Hi Rishabh,
->
-> I hope you're doing well. I wanted to circle back on something that grew directly out of our Credit Risk & Analytics Manager discussions earlier this summer.
->
-> When I last sent you the MSBF GitHub project in July, I had completed the merchant evidence/capacity foundation and told you that the next build would move into configurable offers, pricing, counteroffers, review/decline paths and portfolio strategy.
->
-> I kept working on it.
->
-> That initial framework has now become a completed, published merchant sales-based financing credit-intelligence demonstration. It connects merchant cash-flow evidence and economics to governed structure search, counteroffers and explicit decision authority, then carries funded scenarios through monitoring, servicing and portfolio analysis.
->
-> I also built a four-page Power BI application around it. One of the capabilities I'm most pleased with is the merchant-level Application Journey: it explains *why* a financing decision occurred from the underlying operating evidence and risk/economics, then follows an authorized account into performance, monitoring and servicing.
->
-> Updated project:  
-> [GitHub link]
->
-> Given that you saw the project near its beginning—and that the underlying idea came out of our discussions about the client's sales-based financing business—I thought you might appreciate seeing where it ended up.
->
-> I'm also continuing to explore senior credit-risk and analytics opportunities. If EXL has a current or upcoming need where this combination of credit strategy, analytical engineering and decision intelligence could be useful, I'd be very interested in reconnecting.
->
-> Best regards,  
-> Andrew
-
-## Why I like this approach
-
-It does **not** ask him to revisit the prior hiring decision.
-
-It demonstrates something new about you that wasn't available when they evaluated you: **execution after the interview ended**.
-
-And there is a particularly strong implicit message:
-
-> *I told you what I intended to build. Then I actually built it.*
-
-That's professionally valuable. Your July 29 email specifically promised configurable offers, pricing, counteroffers, review/decline paths, protections, strategy analysis and portfolio learning as the next phase. [export reference: filecite | turn59file0 | L2-L2] You now have physical work corresponding to much of that vision.
-
-I would **not lead with the 557→6,519 result, 1,500 paths, 130 funded scenarios, validation counts, or release mechanics in the email**. Rishabh can encounter those in GitHub. The email's job is to get him interested enough to click.
-
-I also would **not send the résumé on this first reconnection**. He already knows you professionally, and this is a continuation of an existing conversation. Let the completed work reopen the dialogue. If he responds with interest or mentions an opportunity, *then* the newly accepted résumé becomes useful.
-
-One additional consideration: because your July correspondence explicitly referred to **EXL's client and its merchant sales-based financing business**, I would keep the new email at the level above. Don't imply that MSBF reproduces the client's proprietary model or that anything from the interview case was incorporated as confidential information. The public project should stand as your **independent analytical interpretation of the problem domain**.
-
-I think this is one of the more compelling reasons you've had to reconnect with a prior hiring manager. You aren't simply saying, *“I'm still interested.”* You're returning roughly six weeks later with evidence that you followed through on the analytical vision you discussed with him.
+[Private career correspondence or résumé preparation omitted from the project history.]
 <!-- END_SOURCE_MESSAGE -->
 
 
@@ -566,44 +476,7 @@ C123-M00172 · 2026-09-11T11:46:22.268829-04:00 · active path
 Preceding visible parent: [C123-M00171](part-16.md#m-b211443d-9e52-421d-9897-e9340be12f67)
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-Agreed. Rishabh already has the context, so the email should function as a **brief update + reason to reconnect**, not retell MSBF.
-
-I’d send this:
-
-**Subject: MSBF follow-up**
-
-> Hi Rishabh,
->
-> I wanted to circle back on the MSBF project I shared after our Credit Risk & Analytics Manager discussions this summer. When you last saw it, I had completed the merchant evidence/capacity foundation and was beginning the credit-strategy build.
->
-> I kept working on it and recently published the completed platform, including governed structure/counteroffer search, decision authority, account monitoring and servicing, and a Power BI application that explains individual merchant decisions and account journeys.
->
-> Given where the idea started, I thought you might enjoy seeing where it ended up:  
-> **[GitHub link]**
->
-> I remain interested in opportunities with EXL and would welcome the chance to reconnect if there's a current or upcoming fit.
->
-> Best,  
-> Andrew
-
-I think this is the right length.
-
-If you want it **even tighter and a little more conversational**, I actually prefer this version for someone you've already corresponded with:
-
-> Hi Rishabh,
->
-> I wanted to circle back on the MSBF project I shared after our discussions this summer. When you last saw it, I had completed the merchant evidence/capacity foundation and was just beginning the credit-strategy build.
->
-> I kept working on it and recently published the completed platform—including counteroffer/decision logic, account monitoring and servicing, and a Power BI application that explains merchant-level decisions and account journeys.
->
-> Given where the idea started, I thought you might enjoy seeing where it ended up: **[GitHub link]**
->
-> I remain very interested in EXL and would be glad to reconnect if there's a current or upcoming opportunity that could be a fit.
->
-> Best,  
-> Andrew
-
-**I prefer the second.** It sounds like a genuine continuation of your prior exchange rather than a job-application email.
+[Private career correspondence or résumé preparation omitted from the project history.]
 <!-- END_SOURCE_MESSAGE -->
 
 
@@ -627,39 +500,7 @@ C123-M00174 · 2026-09-11T11:51:01.000333-04:00 · active path
 Preceding visible parent: [C123-M00173](part-16.md#m-c45304d9-7235-4221-87b0-9fc61afea568)
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-**Use the same email thread.**
-
-In this case, the continuity is an advantage. The existing thread already documents that:
-
-- you discussed the Credit Risk & Analytics Manager opportunity;
-- you sent Rishabh the initial strategy/architecture materials;
-- he responded that he would review them and keep you posted;
-- you subsequently sent him the early MSBF GitHub build and explicitly described Module 2 as the next phase. [export reference: filecite | turn59file0 | L2-L3]
-
-Your new message is therefore a **genuine follow-up to that exact conversation**. When he opens it, the history underneath immediately validates the story: *Andrew showed me the concept, then the early build, and now he's come back with the completed work.*
-
-I would keep the existing subject:
-
-**Re: Thank you — Credit Risk & Analytics Manager discussion**
-
-That context is more valuable than a new subject such as “MSBF follow-up,” which would require him to reconstruct who you are and why you're contacting him.
-
-I would also make the message slightly tighter specifically because the old thread supplies the backstory:
-
-> Hi Rishabh,
->
-> I wanted to circle back on the MSBF project I shared after our discussions this summer. When you last saw it, I had completed the merchant evidence/capacity foundation and was just beginning the credit-strategy build.
->
-> I kept working on it and recently published the completed platform—including counteroffer/decision logic, account monitoring and servicing, and a Power BI application that explains merchant-level decisions and account journeys.
->
-> Given where the idea started, I thought you might enjoy seeing where it ended up: **[GitHub link]**
->
-> I remain very interested in EXL and would be glad to reconnect if there's a current or upcoming opportunity that could be a fit.
->
-> Best,  
-> Andrew
-
-**Same thread, no attachment, one GitHub link.** That's the approach I'd use.
+[Private career correspondence or résumé preparation omitted from the project history.]
 <!-- END_SOURCE_MESSAGE -->
 
 

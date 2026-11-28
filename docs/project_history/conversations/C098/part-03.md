@@ -48,49 +48,7 @@ Preceding visible parent: [C098-M00092](part-03.md#m-50f75800-799f-4008-95a5-bf1
 **Editorial record note:** Selected excerpt or privacy omission; this is not the complete original message. Attachment references: Andrew_Goad_Portfolio_Second_Layer_Review_R2_20260911(1).zip; 01_SECOND_LAYER_FOCUSED_REVIEW(1).md; 02_RETURN_TO_RESUME_AND_AUDIT_CHATS(1).md; 04_REVIEW_VERIFICATION(1).json; independent_document_inspection(1).json; frozen_record_preservation(1).json; independent_docx_render_comparison(1).json; final_input_nonmutation(1).json
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-F-001 — CDS loss-claim regression	The incomplete Expected Loss phrase is removed from the Credit Risk campaign bullet and synchronized current wording. The qualified toolkit treatment remains.	Correction verified
-F-002 — Baseline lineage	The three original approved PDFs match their exact audit-master members and manifest identities. The four states and cumulative comparisons reconcile.	Provenance correction verified; baseline acceptance remains separate
-F-003 / SLR-04 — Enterprise hierarchy	Supporting tools now have a distinct peer-level heading and their own following paragraph.	Correction verified
-F-004 / SLR-03 — Source-ID rendering	All 21 fields contain complete identifier arrays; human-readable IDs preserve the original memberships.	Correction verified
-F-005 — Senior SSF performance posture	Senior omits the 0.827 clause. Credit Risk retains concordance and PASS_WITH_REVIEW in the same bullet.	Correction verified
-SLR-01 — Lost proof links	Actual Word hyperlinks and PDF URI annotations agree at 6/6, 6/6 and 7/7.	Correction verified
-SLR-02 — Comparison label	Credit Risk now correctly says “In a fixed-population version comparison.”	Correction verified
-SSF purpose refinement	All three entries explicitly identify synthetic customer-retention analysis.	Refinement verified
-Senior MSBF ownership refinement	The existing product bullet now includes redesigned constrained-counteroffer logic.	Refinement verified
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-The important corrections are visible in the delivered résumé pages: Credit Risk preserves the qualified SSF result, removes the incomplete CDS loss claim, and corrects the MSBF comparison; Enterprise separates the supporting tools; Senior incorporates both purpose/ownership refinements.   
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-Original approved → intermediate OCC/MSBF refresh → held R1 portfolio submission → corrected candidate.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-The portfolio-section GitHub links and MSBF title links are restored in all three. CDS and SSF titles are linked wherever featured, and Credit Risk additionally links Metro 2. The targets agree between the Word and PDF representations, and the PDF clickable regions cover the intended text. Actual document inspection
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-MSBF: the product story and your policy judgment now coexist
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-Senior Analytics	Existing MSBF product paragraph; existing SSF paragraph
-Enterprise Data Strategy	Existing SSF purpose paragraph; separation of the supporting-tools heading and paragraph
-Credit Risk	Existing SSF purpose paragraph; CDS campaign wording; MSBF comparison wording
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-Senior Analytics gives MSBF, CDS and SSF enough substance to demonstrate a financing/lifecycle application, executed strategy experimentation and a statistical workflow.
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-Enterprise Data Strategy remains the strongest expanded home for the combination of product design, evidence architecture, decision explanation, controlled improvement and operational follow-through. Its MSBF treatment still leads with both the product and the user experience. 
-
-[Editorial omission: unrelated material between retained excerpts.]
-
-Credit Risk carries the more method-specific SSF treatment, the CDS campaign, MSBF’s product/decision logic, and Metro 2’s furnishing-domain implementation. The professional OCC section remains separate from those independent demonstrations. 
+[Private career correspondence or résumé preparation omitted from the project history.]
 <!-- END_SOURCE_MESSAGE -->
 
 
@@ -567,7 +525,7 @@ Preceding visible parent: [C098-M00161](part-03.md#m-f577a8a5-d3df-482e-b0df-215
 **Editorial record note:** Selected excerpt or privacy omission; this is not the complete original message.
 
 <!-- BEGIN_SOURCE_MESSAGE -->
-proceed with a true restart for the USAA cover letters, using the handoff package, new information i've provided in this chat such as MSBF (if relevant), and prior gold-standard letters as the structural precedent.
+[Unrelated job-search details omitted from the public project record.]
 <!-- END_SOURCE_MESSAGE -->
 
 
@@ -610,12 +568,11 @@ C098-M00175 · 2026-09-14T18:56:46.974652-04:00 · active path
 | Area | Included material |
 |---|---|
 | **Current résumé family** | All three September 14 title-standard baseline Word/PDF pairs, the synchronized private career brief, and the accepted MSBF positioning supplement |
-| **Latest USAA applications** | All three tailored résumés, the **true-restart cover letters with the title clarification**, Top 50 skills lists, and baseline-to-tailored change logs |
-| **Cover-letter precedents** | The **actual six-letter Story Library**, its instructions, and the specific lessons from the rejected USAA attempts—not merely references to those materials |
+[Unrelated job-search details omitted from the public project record.]
 | **Portfolio evidence** | All eight current integration records and narratives, original handoffs, full MSBF briefing, preserved claim inventory, capability matrix, and source archives |
 | **OCC controls** | Eleven evidence cards, project-specific method records, technical interview/prepayment guidance, and the two distinct publication sources |
 | **Authority and history** | Independent baseline acceptance, the subsequent owner-authorized title update, exact artifact identities, and preserved historical comparison files |
-| **Career-search continuity** | USAA, Wells Fargo, Upstart and Accenture status; location preferences; networking context; LinkedIn approvals; README review; and public-writing preferences |
+[Unrelated job-search details omitted from the public project record.]
 
 [Editorial omission: unrelated material between retained excerpts.]
 

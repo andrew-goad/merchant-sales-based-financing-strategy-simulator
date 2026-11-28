@@ -78,7 +78,7 @@ The v2.1-family publication candidate is organized across technical successor so
 
 ## Transparency and provenance
 
-- [Project history](docs/project_history/README.md)
+- [Project history](docs/project_history/README.md) · [Selected decision notes](docs/AI_COLLABORATION.md)
 - [HITL report-to-message evidence guide](docs/project_history/HITL_guide.md)
 - [Native conversation directory and retained branches](docs/project_history/CONVERSATIONS.md)
 - [Source coverage and archive transition](docs/project_history/COVERAGE_AND_PROVENANCE.md)
