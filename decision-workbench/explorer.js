@@ -159,7 +159,8 @@ async function getDaily(k){
   const bin=Uint8Array.from(atob(bundle.base64),c=>c.charCodeAt(0));const stream=new Blob([bin]).stream().pipeThrough(new DecompressionStream("gzip"));
   const buffer=await new Response(stream).arrayBuffer();if(buffer.byteLength!==Object.keys(bundle.index.accounts).length*120*24)throw Error("Daily source size mismatch");
   return {idx:bundle.index,view:new DataView(buffer)};
- })();decodePromises.set(k,p);return p;
+ })().catch(error => {decodePromises.delete(k); throw error;});
+ decodePromises.set(k,p);return p;
 }
 const bankPromises=new Map();
 async function getBank(k){
@@ -174,7 +175,7 @@ async function getBank(k){
    if(raw.byteLength!==Object.keys(idx.accounts).length*120*12)throw Error("Incomplete daily bank evidence");
    return {idx,view:new DataView(raw)};
   })();
-  bankPromises.set(k,task);
+  bankPromises.set(k,task.catch(error => {bankPromises.delete(k); throw error;}));
  }
  return bankPromises.get(k);
 }
@@ -373,18 +374,45 @@ function toView(view){
  target.scrollIntoView({block:"start"});
 }
 function selectApp(id){if(!data)return;selected=id;caseView="case";drawList();drawCase();writeURL(true);toView("case");}
+function studyControls(ready) {
+ for (const id of ["movement","applications"]) $(id).hidden=!ready;
+ for (const id of ["reset","industry","size","relation","metric","side","direction","band"]) $(id).disabled=!ready;
+}
+function showStudyStatus(k,params,failed) {
+ const name=studyMeta(k).name, id=readNum(params.get("merchant")||"");
+ const subject=id===null?name:"merchant "+id6(id)+" in "+name;
+ const message=failed?"Could not open "+subject+".":"Opening "+subject+"…";
+ $("load").textContent=message;
+ $("case").setAttribute("aria-busy",String(!failed));
+ $("case").innerHTML='<p class="eyebrow">Merchant decision</p><h2>'+esc(message)+'</h2>';
+ if(failed){
+  $("case").insertAdjacentHTML("beforeend",'<p>Check the connection or, for offline use, extract the full workbench with its data folder.</p><button type="button" id="retryStudy">Retry this study</button>');
+  $("retryStudy").onclick=()=>openStudy(k,params,true);
+ }
+}
+function navigateStudy(params){
+ const hash="#"+params.toString();
+ if(location.hash!==hash)history.pushState(null,"",hash);
+ openStudy(params.get("study"),params,true);
+}
 async function openStudy(k,params=new URLSearchParams(),fromLink=false){
  // A browser fragment changes immediately, before its hashchange handler runs.
  const openingHash=location.hash;
  if(!studyMeta(k))k="local750";const token=++studyRequest;pending=true;data=null;journey=null;daily=null;bank=null;readReceipt=null;
- $("study").value=k;$("finderStudy").value=k;$("load").textContent="Opening "+studyMeta(k).name+"…";
- const appScript=getScript("data/"+k+".js"),journeyScript=getScript("data/"+k+"-journeys.js");const dayData=getDaily(k).catch(()=>null);const bankData=getBank(k);const scopeScript=getScript("data/receipts/"+k+"-scope.js");
+ $("study").value=k;$("finderStudy").value=k;
+ selected=null;pair=null;subset=[];paired=[];visible=[];
+ $("source").textContent="";
+ studyControls(false);
+ showStudyStatus(k,params,false);
+ if(fromLink && ["case","baseline","stress","comparison","monitoring"].includes(params.get("view")))toView("case");
  try{
-  await Promise.all([appScript,journeyScript,scopeScript]);if(token!==studyRequest)return;
-  const [loadedDaily,loadedBank]=await Promise.all([dayData,bankData]);
+  const [, , , loadedDaily, loadedBank]=await Promise.all([
+   getScript("data/"+k+".js"),getScript("data/"+k+"-journeys.js"),getScript("data/receipts/"+k+"-scope.js"),
+   getDaily(k).catch(()=>null),getBank(k)
+  ]);
   if(token!==studyRequest||location.hash!==openingHash)return;
   code=k;data=MSBF_STUDIES[k];journey=MSBF_JOURNEYS[k];daily=loadedDaily;bank=loadedBank;
-  configureFilters();resetChoice();day=Math.max(1,Math.min(120,Number(params.get("day"))||1));$("asof").value=day;
+  studyControls(true);configureFilters();resetChoice();day=Math.max(1,Math.min(120,Number(params.get("day"))||1));$("asof").value=day;
   $("posture").innerHTML=option("","All applications")+journey.states.map(v=>option(v,human(v))).join("");$("postureSide").value="either";
   for(const id of ["industry","size","relation","metric","posture","postureSide"]){const v=params.get(id);if(v&&[...$(id).options].some(o=>o.value===v))$(id).value=v;}
   configureBand();for(const id of ["side","direction","band"]){const v=params.get(id);if(v&&[...$(id).options].some(o=>o.value===v))$(id).value=v;}
@@ -393,19 +421,20 @@ async function openStudy(k,params=new URLSearchParams(),fromLink=false){
   selected=requested??(k==="local750"?749:null);
   const requestedView=params.get("view")||"";caseView=routeId(requestedView)?requestedView:"";
   const unknown=requested!==null&&!data.rows.some(a=>a[0]===requested);
-  if(unknown){$("lookup").value=id6(requested);selected=null;}
+  if(unknown){
+   $("lookup").value=id6(requested);selected=null;
+   $("finderStatus").textContent="Merchant "+id6(requested)+" was not found in "+studyMeta(k).name+". Choose another study or leave the number empty to browse.";
+  }
   $("load").textContent=unknown?"Merchant "+id6(requested)+" is absent from this study.":(daily?"":"Your browser could not decode the daily file. The saved status history remains available.");
   if($("lookupStudyName"))$("lookupStudyName").textContent=studyMeta(k).name;
   $("source").innerHTML="Selected study: <strong>"+esc(studyMeta(k).name)+'</strong>. <a href="https://github.com/andrew-goad/merchant-sales-based-financing-strategy-simulator/releases/download/msbf-research-assets-2026-11/'+esc(studyMeta(k).asset)+'">Download the source Tableau workbook</a>. Source identity: '+esc(data.scopedSource)+'.';
-  render();positionSelected();pending=false;writeURL(false);if(fromLink&&caseView)toView(caseView);
- }catch(e){if(token!==studyRequest||location.hash!==openingHash)return;pending=false;$("load").textContent="The study files could not be opened. Reload the page. For offline use, extract the full workbench and keep its data folder beside index.html.";console.error(e);}
+  render();$("case").setAttribute("aria-busy","false");positionSelected();pending=false;writeURL(false);if(fromLink&&caseView)toView(caseView);
+ }catch(e){if(token!==studyRequest||location.hash!==openingHash)return;pending=false;data=null;studyControls(false);showStudyStatus(k,params,true);console.error(e);}
 }
 function setupStudyFinder() {
  const study=$("finderStudy"), input=$("finderMerchant"), status=$("finderStatus"), submit=$("finderSubmit");
  study.innerHTML=MSBF_META.map(s=>option(s.code,s.name)).join("");
- let intent=0;
  function edited() {
-  intent++;
   input.removeAttribute("aria-invalid");
   status.textContent="";
   submit.textContent=input.value.trim()?"Open merchant":"Browse applications";
@@ -416,10 +445,10 @@ function setupStudyFinder() {
  document.addEventListener("click",event=>{
   if(event.target.closest('a[href^="#"]'))edited();
  });
- $("studyFinderForm").addEventListener("submit",async event=>{
+ $("studyFinderForm").addEventListener("submit",event=>{
   event.preventDefault();
   edited();
-  const request=intent, k=study.value, meta=studyMeta(k), raw=input.value.trim();
+  const k=study.value, meta=studyMeta(k), raw=input.value.trim();
   const params=new URLSearchParams({study:k});
   let view="applications";
   if(raw){
@@ -430,21 +459,14 @@ function setupStudyFinder() {
     input.focus();
    }
    if(id===null||id<1){invalid("Enter a merchant number such as 749 or 000749.");return;}
-   status.textContent="Looking up merchant "+id6(id)+" in "+meta.name+"…";
-   try { await getScript("data/"+k+".js"); }
-   catch { if(request===intent)status.textContent="The study data could not be opened. Try again, or extract the full offline kit."; return; }
-   if(request!==intent)return;
-   if(!MSBF_STUDIES[k].rows.some(row=>row[0]===id)){
+   if(data && k===code && !data.rows.some(row=>row[0]===id)){
     invalid("Merchant "+id6(id)+" was not found in "+meta.name+". Choose another study or leave the number empty to browse.");
     return;
    }
    params.set("merchant",id6(id));view="case";
   }
   params.set("view",view);
-  const next="#"+params.toString();
-  status.textContent=raw?"Opening merchant "+params.get("merchant")+"…":"Opening all "+num(meta.records)+" applications…";
-  if(location.hash===next){if(!pending)toView(view);}
-  else location.hash=next;
+  navigateStudy(params);
  });
 }
 
@@ -468,7 +490,7 @@ function setup(){
  $("matrix").onclick=e=>{const el=e.target.closest("[data-pair]");if(!el)return;const x=el.dataset.pair.split(",").map(Number);pair=pair&&x[0]===pair[0]&&x[1]===pair[1]?null:x;pageNo=0;selected=null;$("lookup").value="";caseView="";render();writeURL(false);};
  $("clearPair").onclick=()=>{pair=null;pageNo=0;render();writeURL(false);};$("list").onclick=e=>{const b=e.target.closest("[data-id]");if(b)selectApp(Number(b.dataset.id));};
  $("prev").onclick=()=>{if(pageNo>0){pageNo--;drawList();}};$("next").onclick=()=>{pageNo++;drawList();};
- function choose(k,view){const p=new URLSearchParams({study:k});if(view)p.set("view",view);location.hash=p.toString();}
+ function choose(k,view){const p=new URLSearchParams({study:k});if(view)p.set("view",view);navigateStudy(p);}
  $("study").onchange=e=>choose(e.target.value,"filters");$("allstudies").onclick=e=>{const b=e.target.closest("[data-study]");if(b)choose(b.dataset.study,"filters");};
  document.addEventListener("click",e=>{
   if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
