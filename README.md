@@ -1,10 +1,10 @@
-# When repayment follows sales
+# Merchant sales-based financing decision workbench
 
-A business needs to repair its equipment. It receives an advance and agrees to repay a share of its daily sales. A slow sales day means a smaller payment. How does that change the financing a business can obtain and the balance it carries?
+**Would you fund a $17,700 working-capital request?** Merchant 749 met the lender’s return target under both scenarios. Stress left the business with about seven days of cash against a fifteen-day requirement for automatic approval. Follow the request into underwriting, then see why the funded Baseline account triggered an alert even after a payment on day 91.
 
-I built the Merchant Sales-Based Financing Strategy Simulator to follow those questions from underwriting rules to daily collections. The five studies below use synthetic merchants. They demonstrate how the engine makes decisions and applies a contract under modeled conditions. Judging whether these policies work for real businesses requires observed outcomes.
+**[Explore the decision workbench](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/)** · [Find a merchant in the five studies](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#study-finder) · [Test a counteroffer policy](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/operator-experiment.html) · [Research and evidence](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/evidence.html)
 
-**[Read the interactive paper from the beginning](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/)** · [Run an experiment in the Windows GUI](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#750b/experiment) · [Inspect requirements, code and validation](research-site/PROJECT_GUIDE.md)
+I built the simulator to connect financing terms, repayment capacity and the lender’s return to a funding decision, then follow collections and risk on each funded day. Explore 29,750 simulated applications evaluated under Baseline and Recession Energy. Each study uses its own merchants. The original [research edition](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/archive/index.html) documents how the five studies ran.
 
 ## One equipment repair in the 750 Local GUI study
 

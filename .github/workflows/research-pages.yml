@@ -1,10 +1,13 @@
-name: Publish MSBF research
+name: Publish MSBF decision workbench
 
 on:
   pull_request:
     paths:
       - README.md
       - research-site/**
+      - decision-workbench/**
+      - tools/build_decision_pages.py
+      - tools/decision_pages_sha256.json
       - tools/check_pages.py
       - tools/register_research_reports.py
       - tools/render_research_guides.py
@@ -14,6 +17,9 @@ on:
     paths:
       - README.md
       - research-site/**
+      - decision-workbench/**
+      - tools/build_decision_pages.py
+      - tools/decision_pages_sha256.json
       - tools/check_pages.py
       - tools/register_research_reports.py
       - tools/render_research_guides.py
@@ -43,11 +49,13 @@ jobs:
       - name: Verify repository inventory before publishing
         if: github.event_name != 'pull_request' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
         run: python3 -B tools/validate_public_release.py
-      - name: Package the research site
+      - name: Assemble and verify workbench, research archive and historical URLs
+        run: python3 -B tools/build_decision_pages.py ../msbf-pages
+      - name: Package the reviewed MSBF site
         if: github.event_name != 'pull_request' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
         uses: actions/upload-pages-artifact@v4
         with:
-          path: research-site/
+          path: ../msbf-pages/
 
   deploy:
     name: Deploy GitHub Pages
