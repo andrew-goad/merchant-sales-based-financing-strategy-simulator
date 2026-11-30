@@ -1,10 +1,12 @@
 # Merchant sales-based financing decision workbench
 
+Design financing for a business that repays a share of daily sales. Test whether the requested advance or a smaller counteroffer meets the merchant’s cash needs, repayment capacity and the lender’s return hurdle. Save a reference population, change a financing rule, and follow each funded account from booking through daily collections and servicing alerts.
+
 **Would you fund a $17,700 working-capital request?** Merchant 749 met the lender’s return target under both scenarios. Stress left the business with about seven days of cash against a fifteen-day requirement for automatic approval. Follow the request into underwriting, then see why the funded Baseline account triggered an alert even after a payment on day 91.
 
 **[Explore the decision workbench](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/)** · [Find a merchant in the five studies](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#study-finder) · [Test a counteroffer policy](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/operator-experiment.html) · [Research and evidence](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/evidence.html)
 
-I built the simulator to connect financing terms, repayment capacity and the lender’s return to a funding decision, then follow collections and risk on each funded day. Explore 29,750 simulated applications evaluated under Baseline and Recession Energy. Each study uses its own merchants. The original [research edition](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/archive/index.html) documents how the five studies ran.
+Explore 29,750 simulated applications evaluated under Baseline and Recession Energy. Each study uses its own merchants. The original [research edition](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/archive/index.html) documents how the five studies ran.
 
 ## One equipment repair in the 750 Local GUI study
 
