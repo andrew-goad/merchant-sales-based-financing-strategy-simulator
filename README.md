@@ -36,4 +36,4 @@ The original 750 study ran manually in DBeaver and produced 1,500 decisions and 
 
 To trace one payment, start with the contractual balance cap, then follow the SQL into the account-day record. The stage index connects each implementation to its own requirements and acceptance evidence. [Project guide](research-site/PROJECT_GUIDE.md) · [M2.5 business requirements](Module_2/2.05_Daily_Remittance_Exposure_and_Portfolio_Monitoring/v0.2R5_ACCEPTED/docs/BRD.md) · [Collection cap in SQL](Module_2/2.05_Daily_Remittance_Exposure_and_Portfolio_Monitoring/v0.2R5_ACCEPTED/src/current/03_166_generation.sql#L872) · [Requirements and validation by stage](docs/BRD_AND_VALIDATION_INDEX.md) · [Development history](docs/project_history/README.md)
 
-Andrew R. Goad · [LinkedIn](https://www.linkedin.com/in/andrewrgoad) · [Cite the research or software](research-site/PROJECT_GUIDE.md#cite-this-work)
+Andrew R. Goad · [All six analytical portfolios](https://andrew-goad.github.io/) · [LinkedIn](https://www.linkedin.com/in/andrewrgoad) · [Cite the research or software](research-site/PROJECT_GUIDE.md#cite-this-work)
