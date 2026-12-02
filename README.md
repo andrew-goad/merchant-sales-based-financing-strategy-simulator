@@ -8,6 +8,10 @@ Design financing for a business that repays a share of daily sales. Test whether
 
 Five studies evaluated 29,750 synthetic applications under Baseline and Recession Energy. Two ran locally and three on AWS. The largest [Windows EC2 study](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#studies) evaluated 25,000 applications and produced 521,040 daily monitoring records for funded accounts. Each study uses its own merchants. The original [research edition](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/archive/index.html) documents how the five studies ran.
 
+## Design a merchant financing experiment
+
+Choose a synthetic merchant population, generate its sales and deposits, then test a policy on the same businesses. The [searchable field key](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/parameter-guide/) covers 180 entries from the Windows operator. It identifies 57 merchant-generation inputs and 10 policy controls, with scoped defaults, validation and source references. Explore the [visual parameter map](decision-workbench/parameter-guide/MSBF-Merchant-Financing-Parameter-Map.png), [download the searchable PDF](decision-workbench/parameter-guide/MSBF-Parameter-Map-and-Field-Key.pdf) or [get the field-guide release](https://github.com/andrew-goad/merchant-sales-based-financing-strategy-simulator/releases/tag/msbf-parameter-guide-2026-12).
+
 ## One equipment repair in the 750 Local GUI study
 
 Merchant **000462** received the same **$146,600 advance** on the same terms in both scenarios. The agreed total repayment was **$184,463.41**. On day one, eligible sales of $24,302.06 generated a $2,373.63 payment at the 9.7672% remittance rate. The balance fell to $182,089.78. The model replays sales already available at underwriting, and the two balance paths first diverge on day 61.
