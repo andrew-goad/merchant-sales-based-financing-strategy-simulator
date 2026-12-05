@@ -36,7 +36,7 @@ for p in governed_files():
     try: t=p.read_text(encoding='utf-8-sig')
     except Exception: continue
     rel=p.relative_to(root)
-    if not (len(rel.parts)>=2 and rel.parts[0]=='docs' and rel.parts[1]=='project_history') and re.search(r'\{\{[^}]+\}\}',t): errors.append(f'Unresolved placeholder: {rel}')
+    if re.search(r'\{\{[^}]+\}\}',t): errors.append(f'Unresolved placeholder: {rel}')
     if '/mnt/data/' in t or '/home/oai/' in t or re.search(r'(?i)C:\\Users\\',t): errors.append(f'Local/session path leakage: {rel}')
     if '"content_type":"thoughts"' in t or '"content_type": "thoughts"' in t: errors.append(f'Internal reasoning record published: {rel}')
     for pat in secret_patterns:
@@ -73,20 +73,31 @@ for r in rows:
 
 # Expected release surfaces.
 required=[
+ 'PUBLIC_DISCLOSURE_POLICY.md',
+ 'tools/check_conversation_boundary.py',
+ 'tools/conversation-boundary.json',
  'Module_2/README.md',
  'docs/enterprise_architecture/Enterprise_Merchant_Sales_Based_Financing_Platform_v2.png',
  'docs/executive_strategy/From_First_Advance_to_Intelligent_Portfolio_v2.pdf',
  'docs/campaign_scale/README.md',
  'docs/campaign_scale/CAMPAIGN_SCALE_GOVERNANCE_BOUNDARY.md',
- 'docs/project_history/README.md',
- 'docs/project_history/CONVERSATIONS.md',
- 'docs/project_history/indexes/messages.csv',
- 'docs/project_history/indexes/conversations.csv',
- 'docs/project_history/HITL_guide.md',
- 'docs/project_history/reader/index.html',
 ]
 for rel in required:
     if not (root/rel).is_file(): errors.append(f'Required publication artifact missing: {rel}')
+# The curated guide replaces complete working histories in the public contract.
+from check_conversation_boundary import inspect as inspect_conversation_boundary
+boundary = inspect_conversation_boundary((p.relative_to(root).as_posix(), p) for p in governed_files())
+for path in boundary['prohibited_paths']:
+    errors.append(f'Working-conversation collection prohibited in public tree: {path}')
+for item in boundary['prohibited_targets']:
+    errors.append(f'Working-conversation link prohibited: {item["path"]} -> {item["target"]}')
+disclosure = json.loads((root/'tools/conversation-boundary.json').read_text(encoding='utf-8'))
+guide = 'https://andrew-goad.github.io/portfolio/ai-evidence.html'
+if disclosure.get('curated_guide') != guide:
+    errors.append('Curated guide contract differs')
+if guide not in (root/'PUBLIC_DISCLOSURE_POLICY.md').read_text(encoding='utf-8'):
+    errors.append('Curated guide missing from public policy')
+
 # 12 Module 2 stage roots.
 stage_roots=[p for p in (root/'Module_2').iterdir() if p.is_dir() and re.match(r'2\.\d{2}_',p.name)]
 if len(stage_roots)!=12: errors.append(f'Module 2 stage folder count: expected 12, observed {len(stage_roots)}')

@@ -1,3 +1,9 @@
+# Current public-disclosure reading note — December 4, 2026
+
+The dated integration records below are preserved as event-time provenance. Their earlier plans to publish complete working histories do not govern the next public edition. Complete working records are excluded from this edition and preserved in private evidence; the current public reading route is [selected leadership evidence](https://andrew-goad.github.io/portfolio/ai-evidence.html#hitl). This navigation correction does not change the historical technical acceptance or authorize publication.
+
+---
+
 # Final local editorial freeze · ready for release engineering
 
 **Local snapshot:** integrated R6 final micro-polish, built 2026-09-10. The owner approved the R5 documentation direction and authorized this bounded finishing pass. The local status is `FINAL_LOCAL_EDITORIAL_FREEZE_READY_FOR_RELEASE_ENGINEERING`. Archive and delivered-overlay results are recorded in the external delivery-verification record.
@@ -20,7 +26,7 @@ No Git mutation, publication, supersession, database/engine execution, Desktop r
 
 # Current R20 / local history-freeze overlay
 
-IA-D-R20-INT-001 ACCEPT_WITH_OBSERVATIONS governs the exact accepted pre-history R3. R18-PKG-CLOSURE-F001 and INT-PUB-F-001 are closed; INT-PUB-O-002 remains closed/no regression. The separately constructed history derivative freezes the supplied visible corpus with disclosed fidelity limitations. [Historical transcript compilation and coverage](https://github.com/andrew-goad/merchant-sales-based-financing-strategy-simulator/tree/4502b11bb2b040a65a26546bc479e9c8c11a3a22/docs/project_history/chatgpt_logs_through_2026-09-09).
+IA-D-R20-INT-001 ACCEPT_WITH_OBSERVATIONS governs the exact accepted pre-history R3. R18-PKG-CLOSURE-F001 and INT-PUB-F-001 are closed; INT-PUB-O-002 remains closed/no regression. The separately constructed history derivative freezes the supplied visible corpus with disclosed fidelity limitations. Historical transcript compilation and coverage (retained private source).
 
 IA-PUB-R20-INTEGRATED-001 is conditional authority for a later controlled release. No Git/publication/supersession has occurred here. Four carrier rehashes, fresh owner Git/tag preflight, final commit binding and later hosted/Windows verification remain separate. The accepted PBIX and all technical/public asset bytes remain unchanged.
 

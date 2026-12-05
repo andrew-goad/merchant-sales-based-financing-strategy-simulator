@@ -31,7 +31,7 @@ This addition does not change any simulator version, release tag, accepted-sourc
 
 # Current artifact overlay
 
-The v2.1-family publication candidate is organized across technical successor source, Power BI, cohort, visual gallery, change control, reproducibility, and history. The full qualification evidence and checkpoint carriers are control/audit artifacts rather than ordinary Git-tree content; the public tree carries a bounded qualification summary and exact hashes. Final Independent Audit decides publication/supersession; hosted verification is downstream.
+The v2.1-family publication candidate is organized across technical successor source, Power BI, cohort, visual gallery, change control, reproducibility, and selected leadership evidence. The full qualification evidence and checkpoint carriers are control/audit artifacts rather than ordinary Git-tree content; the public tree carries a bounded qualification summary and exact hashes. Final Independent Audit decides publication/supersession; hosted verification is downstream.
 
 ---
 
@@ -78,10 +78,8 @@ The v2.1-family publication candidate is organized across technical successor so
 
 ## Transparency and provenance
 
-- [Project history](docs/project_history/README.md) · [Selected decision notes](docs/AI_COLLABORATION.md)
-- [HITL report-to-message evidence guide](docs/project_history/HITL_guide.md)
-- [Native conversation directory and retained branches](docs/project_history/CONVERSATIONS.md)
-- [Source coverage and archive transition](docs/project_history/COVERAGE_AND_PROVENANCE.md)
+- [Selected leadership evidence](https://andrew-goad.github.io/portfolio/ai-evidence.html#hitl) · [Selected decision notes](docs/AI_COLLABORATION.md)
+- [Public disclosure boundary](PUBLIC_DISCLOSURE_POLICY.md). Complete working conversations and full provenance records are excluded from this edition and preserved in private evidence; this guide contains selected excerpts and explanations.
 - [Project lineage](docs/project_lineage/)
 - [Synthetic data snapshot documentation](docs/data_snapshot/README.md)
 

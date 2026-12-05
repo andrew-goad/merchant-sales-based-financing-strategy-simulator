@@ -1,3 +1,9 @@
+# Current public-disclosure reading note — December 4, 2026
+
+This preserved plan describes its historical integration event. Its working-history publication step is superseded for the next public tree: complete conversations are excluded from this edition and preserved in private evidence, with only [selected leadership evidence](https://andrew-goad.github.io/portfolio/ai-evidence.html#hitl) linked publicly. Technical source and acceptance records remain unchanged.
+
+---
+
 # Repository integration plan — full publication scope
 
 ## Baseline and construction

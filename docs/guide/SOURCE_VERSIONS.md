@@ -18,9 +18,9 @@ Current navigation should make the accepted system easy to understand without er
 
 **What it is:** Version-separated retained sources/results, current policy and analytical implementation. **How to read it:** Read exact identities and source roles; the PBIX is not renamed for an editorial revision.
 
-**Current history and editorial reading**
+**Selected leadership evidence and editorial reading**
 
-**What it is:** Frozen finite history plus current companions/navigation and finalization metadata. **How to read it:** Source-owner derivatives; not a new technical release or an already live public successor.
+**What it is:** Selected public leadership accounts plus current companions/navigation and finalization metadata. Complete working histories are excluded from this edition and preserved in private evidence. **How to read it:** Source-owner derivatives; not a new technical release or an already live public successor.
 
 
 [Current R26 integration projection](../../successor_candidates/m2-g3-v2.1-r26-integration/README.md) · [Historical rc2 entry](../../successor_candidates/m2-g3-v2.1.0-rc2/) · [Current R20/finalization state](../release_integration/module_2_g3_v2_1/CURRENT_STATE.md).
@@ -33,7 +33,7 @@ R4 adds the finite, sanitized history freeze. This editorial candidate adds curr
 
 ### Development and project assurance
 
-The development process is documented and AI-assisted. **Independent Audit** is the named project assurance workstream, not a claim of an external audit-firm or regulatory engagement. [Read the native development record](../project_history/README.md).
+The development process is documented and AI-assisted. **Independent Audit** is the named project assurance workstream, not a claim of an external audit-firm or regulatory engagement. [Read selected leadership evidence](https://andrew-goad.github.io/portfolio/ai-evidence.html#hitl).
 
 ## The original program classes are not a universal launcher
 
@@ -51,11 +51,11 @@ R26's successful retained-final resume is bound to checkpoint evidence and exact
 
 [M1.17 source caveat and exact original](stages/M1_17.md) · [Retained strategy output carrier](../../successor_candidates/m2-g3-v2.1-r26-integration/source/inputs/PHASE2C_R4_STRATEGY.zip) · [Exact Route-B qualification record](../reproducibility/m2_v2_1/PUB_RUN_001_ROUTE_B_QUALIFICATION_R1.md).
 
-## Frozen history and current use
+## Private retained history and current use
 
-The current conversation corpus is selected from the supplied native ChatGPT export and ends at its recorded message cutoffs. Original roles, branches and messages are retained with disclosed privacy omissions and mixed-purpose excerpts. Earlier PDF, OCR, copy/paste and summary compilations are retired to Git history. Attachment references do not establish recovered attachment bytes. Documentation updates are recorded in Git rather than recursively added to their own transcript.
+The retained private evidence copy of the conversation corpus is selected from the supplied native ChatGPT export and ends at its recorded message cutoffs. Original roles, branches and messages are retained with disclosed privacy omissions and mixed-purpose excerpts. Earlier PDF, OCR, copy/paste and summary compilations are retired to Git history. Attachment references do not establish recovered attachment bytes. Documentation updates are recorded in Git rather than recursively added to their own transcript.
 
-[Read history coverage and provenance](../project_history/COVERAGE_AND_PROVENANCE.md) · [Use the concise current-use guide](CURRENT_USE.md).
+[Read the public disclosure boundary](../../PUBLIC_DISCLOSURE_POLICY.md) · [Use the concise current-use guide](CURRENT_USE.md).
 
 ## Separate release continuation
 

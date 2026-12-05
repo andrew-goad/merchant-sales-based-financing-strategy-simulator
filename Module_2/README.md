@@ -63,6 +63,6 @@ Every stage includes:
 - [Module 2 lineage exhibit](../docs/enterprise_architecture/Module_2_Governed_Decisioning_Operations_Portfolio_&_G3_Acceptance_Lineage.png)
 - [Executive explanation of the accepted platform](../docs/executive_strategy/README.md)
 - [Campaign Scale Certification](../docs/campaign_scale/README.md)
-- [Development transparency archive](../docs/project_history/README.md)
+- [Selected leadership evidence](https://andrew-goad.github.io/portfolio/ai-evidence.html#hitl)
 
 The public stage tree is the source-navigation authority for the GitHub release. Conversation history and campaign preparation do not modify accepted stage identities.
